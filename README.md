@@ -72,6 +72,11 @@ The bias enlies with the training data involved, if I were to use several bright
 
     * Why is it useful to be able to download your trained model files (like `model.json`, `weights.bin`) and share them (e.g., via GitHub)? What does this enable?
 
+Downlooading model files such as the model.josn and weights.bin makes the AI portable, meaning, it can function outside the boundaries of the training website and can be incorporated into cusomized apps or hardware. Sharing these files on GitHub can enable collobaroation with others to help improve upon the model, so that way it can run locally on a device.
+
+
+    
+
 5.  **Real-World Applications & Ethics:**
     * Brainstorm 2-3 real-world applications where a similar image classification model could be useful.
   
@@ -84,6 +89,10 @@ Navigation and Safety: AI modelcs can be trained to recongnize household hazards
    
     * Briefly discuss one ethical consideration that developers should keep in mind when building and deploying image recognition AI in the real world (e.g., related to fairness, privacy, misuse).
 
+   Algroithmic fairness and Bias is a critical ethical conisderation for delvopers beccause the training data has to be diverse and not exclusive. If a model is trained under one-sided results (perfect or not), it is highly likely that the results will be biased since it is not taking results from other environements and people. In reality, this can lead to serious consequences such as secrity systems failing to differentiate authorized personnel from infiltrators or AI hiring tools unfairly filtering out qualfied candidates due to gender preference from flawed statistics. 
+
+
+    
 ## (Optional) Challenges Faced / Interesting Discoveries
 * Add any other specific challenges you encountered or interesting things you discovered during this lab.
 
